@@ -1,4 +1,3 @@
-"""Run the Student 2 sample workflow from raw Parquet to a live search."""
 import argparse
 from pathlib import Path
 

@@ -1,4 +1,3 @@
-"""Student 3/4 integration: from src.retriever import search."""
 import argparse
 import json
 import os
